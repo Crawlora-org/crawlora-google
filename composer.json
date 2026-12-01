@@ -1,6 +1,6 @@
 {
   "name": "crawlora/google",
-  "description": "Crawlora Google API client with 40 endpoints for Maps search, places, reviews and photos; News; Trends; Finance quotes and markets; suggestions; videos; and jobs",
+  "description": "PHP client for Crawlora's hosted Google API. Access Maps search, places, reviews and photos; News; Trends; Finance quotes and markets; suggestions; videos; and jobs.",
   "keywords": [
     "crawlora",
     "api-client",
@@ -44,6 +44,6 @@
   "homepage": "https://crawlora.net/?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=google-php-homepage",
   "support": {
     "source": "https://github.com/Crawlora-org/crawlora-google",
-    "docs": "https://crawlora.net/docs?utm_source=packagist&utm_medium=referral&utm_campaign=platform-clients&utm_content=google-php-api-docs"
+    "docs": "https://github.com/Crawlora-org/crawlora-google/blob/main/php/README.md"
   }
 }
